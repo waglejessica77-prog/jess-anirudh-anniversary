@@ -1,2 +1,0 @@
-# jess-anirudh-anniversary
-us
